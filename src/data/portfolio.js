@@ -88,7 +88,7 @@ export const works = [
     link: 'https://github.com/DanielMabadeje/nativephp-mobile-reorderable',
     img: '/work/oss-nativephp-mobile-reorderable.webp',
     title: 'NativePHP Mobile Reorderable',
-    desc: 'NativePHP Mobile plugin for true hold-and-drag list reordering in EDGE UIs, with icon-based controls as an accessible fallback.',
+    desc: 'Planning-stage NativePHP Mobile plugin for true hold-and-drag list reordering in EDGE UIs, with icon-based controls as an accessible fallback.',
   },
   {
     cat: 'personal',
