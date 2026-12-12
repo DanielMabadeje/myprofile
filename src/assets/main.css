@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&family=Geist:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..700&family=Manrope:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap');
 
 *, *::before, *::after {
   box-sizing: border-box;
@@ -23,9 +23,10 @@
   --green-bg: #EAF3DE;
   --amber: #854F0B;
   --amber-bg: #FAEEDA;
-  --serif: 'Instrument Serif', Georgia, serif;
-  --mono: 'DM Mono', 'Courier New', monospace;
-  --sans: 'Geist', system-ui, sans-serif;
+  --display: 'Bricolage Grotesque', 'Manrope', system-ui, sans-serif;
+  --serif: var(--display);
+  --mono: 'JetBrains Mono', 'SFMono-Regular', 'Courier New', monospace;
+  --sans: 'Manrope', system-ui, -apple-system, sans-serif;
   --radius: 10px;
   --radius-lg: 16px;
   --nav-h: 64px;

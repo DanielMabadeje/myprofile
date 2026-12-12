@@ -1,8 +1,22 @@
 export const works = [
   {
     cat: 'team',
+    link: 'https://agnimble.com/',
+    img: '/work/agnimble.webp',
+    title: 'AGnimble',
+    desc: 'Digital infrastructure for the green coffee trade — traceability, quality and logistics from East African origin to buyers.',
+  },
+  {
+    cat: 'team',
+    link: 'https://kovolabs.io/',
+    img: '/work/kovo-labs.webp',
+    title: 'Kovo Labs',
+    desc: 'Design and engineering studio building brands, products and digital systems for ambitious businesses.',
+  },
+  {
+    cat: 'team',
     link: 'https://lightningworkgroup.com/',
-    img: 'https://media.licdn.com/dms/image/C4E05AQHAJIVWG2UvsA/videocover-low/0/1670403382604?e=2147483647&v=beta&t=7A03myHfZaQGFXmtFY9oqupn0RbY51P-P_8fNeeZI74',
+    img: '/work/lightning-workgroup.webp',
     title: 'Lightning WorkGroup',
     desc: 'Creative technical solutions to complex business problems.',
   },
@@ -23,7 +37,7 @@ export const works = [
   {
     cat: 'team',
     link: 'https://gbefunwa.com/',
-    img: 'https://media.licdn.com/dms/image/C4D1BAQGyL6f7iVZzZQ/company-background_10000/0/1632165354685/gbefunwa_cover?e=2147483647&v=beta&t=4vkKhBUbler-FKKNa4AtkPFnckIJoiDAer3Z6T7-88c',
+    img: '/work/gbefunwa.webp',
     title: 'Gbefunwa',
     desc: 'Managed WordPress hosting company.',
   },
@@ -37,7 +51,7 @@ export const works = [
   {
     cat: 'team',
     link: 'https://middey.com/',
-    img: 'https://cdn1.vc4a.com/media/2022/09/Middey-Logo-RGB-JPGFILES_Horizontal-Logo-Gold-Background-1024x512.jpg',
+    img: '/work/middey.webp',
     title: 'Middey Technologies',
     desc: 'Modern era payments, payroll & accounting platform.',
   },
@@ -56,16 +70,52 @@ export const works = [
     desc: 'Opportunity centre for technical talents and local businesses.',
   },
   {
+    cat: 'product',
+    link: 'https://cuesessions.com/',
+    img: '/work/cue-sessions.webp',
+    title: 'Cue Sessions',
+    desc: 'Virtual recording sessions with low-latency audio and video — a product built with the team at Kovo Labs.',
+  },
+  {
+    cat: 'product',
+    link: 'https://getmotf.vercel.app/',
+    img: '/work/motf.webp',
+    title: 'Motf',
+    desc: 'A free desktop app that splits any audio file into clean stems — built with the team at Kovo Labs.',
+  },
+  {
     cat: 'personal',
-    link: 'https://github.com/DanielMabadeje',
-    img: 'https://cdn.hashnode.com/res/hashnode/image/upload/v1677155107770/hY5y1PcU6.jpeg',
-    title: 'Open Source Projects',
-    desc: 'PHP-Solidity transpiler, MVC Framework, and more on GitHub.',
+    link: 'https://github.com/DanielMabadeje/nativephp-mobile-reorderable',
+    img: '/work/oss-nativephp-mobile-reorderable.webp',
+    title: 'NativePHP Mobile Reorderable',
+    desc: 'NativePHP Mobile plugin for true hold-and-drag list reordering in EDGE UIs, with icon-based controls as an accessible fallback.',
+  },
+  {
+    cat: 'personal',
+    link: 'https://github.com/DanielMabadeje/php-solidity',
+    img: '/work/oss-php-solidity.webp',
+    title: 'PHP-Solidity',
+    desc: 'A PHP-to-Solidity transpiler — write EVM smart contracts using familiar PHP 8 class syntax, attributes and a CLI.',
+  },
+  {
+    cat: 'personal',
+    link: 'https://github.com/DanielMabadeje/laravel-dao-generator',
+    img: '/work/oss-laravel-dao-generator.webp',
+    title: 'Laravel DAO Generator',
+    desc: 'Generates the full Service → DAO → Repository stack, optional DTOs and container bindings with zero boilerplate.',
+  },
+  {
+    cat: 'personal',
+    link: 'https://github.com/DanielMabadeje/Batchmail',
+    img: '/work/oss-batchmail.webp',
+    title: 'Batchmail',
+    desc: 'A Chrome extension and Laravel backend for sending paced batch email through your own Gmail account.',
   },
 ]
 
 export const catLabels = {
   team: 'With Teams',
+  product: 'Products',
   freelance: 'Freelance',
   personal: 'Personal / OSS',
 }
