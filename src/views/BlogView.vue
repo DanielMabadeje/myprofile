@@ -3,7 +3,7 @@ import SectionHeader from '@/components/SectionHeader.vue'
 import { useMediumFeed } from '@/composables/useMediumFeed'
 import { useFadeIn } from '@/composables/useFadeIn'
 
-const { posts, loading, error } = useMediumFeed('mabadejedaniel1', 6)
+const { posts, loading, error } = useMediumFeed('mabadejedaniel1', 10)
 useFadeIn()
 </script>
 
