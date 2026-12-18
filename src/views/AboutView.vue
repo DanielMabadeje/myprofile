@@ -38,7 +38,7 @@ useFadeIn()
           blockchain, and wherever the problem takes me.
         </p>
         <p>
-          Beyond client work, I co-founded <strong>PHPTalks Nigeria</strong>, a growing community
+          Beyond client work, I co-founded <strong>PHPTalks</strong>, a growing community
           of 1,400+ developers where I help organize events, facilitate learning, and push PHP into
           unconventional domains.
         </p>
