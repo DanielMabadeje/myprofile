@@ -163,6 +163,15 @@ export const packages = [
     tags: ['PHP', 'MVC', 'GitHub'],
     status: 'published',
   },
+
+  {
+    icon: '🔌',
+    name: 'NativePHP Mobile Reorderable',
+    desc: 'This plugin adds a keyed vertical reorderable list to NativePHP Mobile on iOS (SwiftUI) and Android (Jetpack Compose). Rows can contain ordinary NativePHP content. Reordering emits one event on drop containing the complete ordered list of stable keys; your PHP app remains the source of truth.',
+    link: 'https://github.com/DanielMabadeje/nativephp-mobile-reorderable',
+    tags: ['PHP', 'NativePHP', 'GitHub'],
+    status: 'published',
+  },
   // {
   //   icon: '🔌',
   //   name: 'Rimplenet Plugin',
